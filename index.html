@@ -20,7 +20,7 @@
   </div>
 
   <script>
-    var BASE  = 'https://script.google.com/macros/s/AKfycbzrjmufgj5Ra7UkFut3zfeqwQIvwAG87cTNSM2m0fQLNpY-dnR5NsxarZXFFrvhGju-ww/exec';
+    var BASE  = 'https://script.google.com/macros/s/AKfycbwv4Fx3JioNQjtNInwjpnWnmzJepyc16m6_cfkBCPM7kS_i6Bcn_UVyInaqPOJXiK_uWA/exec';
     var empId = new URLSearchParams(window.location.search).get('empId') || '';
     document.getElementById('app').src = empId ? BASE + '?empId=' + encodeURIComponent(empId) : BASE;
   </script>
